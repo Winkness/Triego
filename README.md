@@ -9,7 +9,7 @@
 </div>
 </div>
 
-![framework](./Hyperdino.jpg)
+![framework](./fig/fig1.pdf)
 # To do list
 - 2026/12/1 Environmental Description.
 - 2026/12/x Data-Toolkit.
