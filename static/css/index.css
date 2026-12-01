@@ -1,0 +1,77 @@
+body {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.publication-title {
+  line-height: 1.2;
+  overflow-wrap: break-word;
+}
+
+.publication-links {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.abstract-section {
+  padding-top: 0.75rem;
+}
+
+.abstract-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.media-section {
+  padding-top: 0;
+}
+
+.media-slot {
+  margin-bottom: 3rem;
+  scroll-margin-top: 2rem;
+}
+
+.media-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 12rem;
+  padding: 2rem;
+  border: 2px dashed #cbd5e1;
+  border-radius: 10px;
+  background: #f8fafc;
+  color: #475569;
+  text-align: center;
+}
+
+.project-figure,
+#project-demo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.footer {
+  font-size: 0.875rem;
+}
+
+@media screen and (max-width: 768px) {
+  .publication-title.title.is-1 {
+    font-size: 2rem;
+  }
+
+  .abstract-text {
+    text-align: left;
+  }
+}
+
+.publication-title {
+  font-family: 'Google Sans', sans-serif;
+}

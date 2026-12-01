@@ -37,7 +37,7 @@ const MEDIA = {
 
 官方说明：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
-只发布当前目录即可；原模板未使用的图片与脚本不再被页面引用，可在后续整理时清理。本次没有执行线上发布。
+只发布当前目录即可。原模板未使用的图片、视频、插值帧、轮播/滑块脚本及样式已清理；static/images/ 和 static/videos/ 保留为空目录，供后续放入 TriEgo 素材。本次没有执行线上发布。
 
 ## 模板许可
 
