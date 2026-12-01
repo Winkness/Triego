@@ -18,7 +18,7 @@
 - 2026/12/x 3R Part.
 - 2026/12/x Checkpoints.
 # Requirements
--Pytorch x.xx.x
+-Pytorch 2.7.1+cu128
 # Clone Repository
 ```shell
 git clone https://github.com/Winkness/Triego.git
