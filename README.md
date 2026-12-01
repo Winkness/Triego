@@ -26,7 +26,7 @@ cd Triego
 ```
 # Get Started 
 ```shell
-conda create -n TriEgo python==3.x
+conda create -n TriEgo python==3.12.0
 conda activate TriEgo
 pip install -r requirements.txt
 ```
