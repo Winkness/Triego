@@ -1,1 +1,57 @@
-Triego
+# TriEgo
+<div align="center">
+
+<h1>TriEgo: A Triplet Reciprocal Framework for Egocentric Video Understanding, Scene Reconstruction, and Motion Estimation</h1>
+<div>
+    <h4 align="center"> 
+        • <a href="https://winkness.github.io/Triego/" target='_blank'>[Paper]</a> • <a href="https://github.com/Winkness/Triego" target='_blank'>[Code]</a> • <a href="https://github.com/Winkness/Triego" target='_blank'>[Data-toolkit]</a> •
+    </h4>
+</div>
+</div>
+
+![framework](./Hyperdino.jpg)
+# To do list
+- 2026/12/1 Environmental Description.
+- 2026/12/x Data-Toolkit.
+- 2026/12/x Egocentric Video Understanding Part.
+- 2026/12/x BIG-Ego Part.
+- 2026/12/x 3R Part.
+- 2026/12/x Checkpoints.
+# Requirements
+-Pytorch x.xx.x
+# Clone Repository
+```shell
+git clone https://github.com/Winkness/Triego.git
+cd Triego
+```
+# Get Started 
+```shell
+conda create -n TriEgo python==3.x
+conda activate TriEgo
+pip install -r requirements.txt
+```
+Please download the necessary dataset：ADT,AMASS,BABEL.
+Please refer to the instructions for [EgoAllo](https://github.com/brentyi/egoallo), [Qwen3.6](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [HaMeR](https://github.com/geopavlakos/hamer) and [Human3R](https://github.com/fanegg/Human3R) regarding the necessary environment configuration.
+# Datasets
+- [AMASS](https://amass.is.tue.mpg.de/)
+- [BABEL](https://github.com/abhinanda-punnakkal/BABEL)
+- [ADT](https://www.projectaria.com/datasets/adt/)
+# Data-Toolkit
+```shell
+xxxxx
+```
+
+# Citation
+
+If you find TriEgo useful in your research or refer to the provided baseline results, please star ⭐ this repository and consider citing
+```
+xxx
+```
+# Acknowledgement
+## Pretrained Model
+- [Qwen3.6-35b-a3b](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+- [Cosmos Nano](https://huggingface.co/nvidia/Cosmos3-Nano)
+## Datasets
+- [AMASS](https://amass.is.tue.mpg.de/)
+- [BABEL](https://github.com/abhinanda-punnakkal/BABEL)
+- [ADT](https://www.projectaria.com/datasets/adt/)
