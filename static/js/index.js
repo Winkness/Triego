@@ -1,8 +1,8 @@
 // Media interfaces: use paths relative to index.html, or HTTPS file URLs.
 // Empty values keep the placeholders visible and trigger no media requests.
 const MEDIA = {
-  imageSrc: '', // Example: './static/images/triego-overview.png'
-  imageAlt: '', // Describe the image when adding it.
+  imageSrc: './static/images/fig1.png',
+  imageAlt: 'Method Overview: TriEgo connects egocentric video understanding, motion estimation, and human-scene reconstruction for joint optimization.',
   videoSrc: '', // Example: './static/videos/triego-demo.mp4' (not a video watch-page URL)
   videoPoster: '' // Optional: './static/images/triego-video-poster.jpg'
 };
