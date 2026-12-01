@@ -9,7 +9,7 @@
 </div>
 </div>
 
-![framework](./fig/fig1.pdf)
+![framework](./fig/fig1_00.png)
 # To do list
 - 2026/12/1 Environmental Description.
 - 2026/12/x Data-Toolkit.
