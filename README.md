@@ -30,8 +30,8 @@ conda create -n TriEgo python==3.x
 conda activate TriEgo
 pip install -r requirements.txt
 ```
-Please download the necessary dataset：ADT,AMASS,BABEL.
-Please refer to the instructions for [EgoAllo](https://github.com/brentyi/egoallo), [Qwen3.6](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [HaMeR](https://github.com/geopavlakos/hamer) and [Human3R](https://github.com/fanegg/Human3R) regarding the necessary environment configuration.
+- Please download the necessary dataset：ADT,AMASS,BABEL.
+- Please refer to the instructions for [EgoAllo](https://github.com/brentyi/egoallo), [Qwen3.6](https://huggingface.co/Qwen/Qwen3.6-35B-A3B), [HaMeR](https://github.com/geopavlakos/hamer) and [Human3R](https://github.com/fanegg/Human3R) regarding the necessary environment configuration.
 # Datasets
 - [AMASS](https://amass.is.tue.mpg.de/)
 - [BABEL](https://github.com/abhinanda-punnakkal/BABEL)
