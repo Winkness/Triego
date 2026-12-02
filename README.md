@@ -42,7 +42,7 @@ cd Data-Toolkit
 # Change the path and switch to all sequences that contain Skeleton_T.json
 python transfer.py
 ```
-
+![sample](./fig/sample.png)
 # Citation
 
 If you find TriEgo useful in your research or refer to the provided baseline results, please star ⭐ this repository and consider citing
