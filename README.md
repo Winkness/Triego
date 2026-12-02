@@ -36,8 +36,11 @@ pip install -r requirements.txt
 - [BABEL](https://github.com/abhinanda-punnakkal/BABEL)
 - [ADT](https://www.projectaria.com/datasets/adt/)
 # Data-Toolkit
+Obtain ADT data applicable to the human body of the smplh model
 ```shell
-xxxxx
+cd Data-Toolkit
+# Change the path and switch to all sequences that contain Skeleton_T.json
+python transfer.py
 ```
 
 # Citation
