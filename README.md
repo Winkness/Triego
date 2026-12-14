@@ -50,6 +50,7 @@ If you find TriEgo useful in your research or refer to the provided baseline res
 xxx
 ```
 # Acknowledgement
+# We build upon the following outstanding open-source projects:
 ## Pretrained Model
 - [Qwen3.6-35b-a3b](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
 - [Cosmos Nano](https://huggingface.co/nvidia/Cosmos3-Nano)
